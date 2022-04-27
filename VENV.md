@@ -10,6 +10,7 @@ $ pip list
 $ python -m pip install --upgrade pip
 
 $ pip install opencv-python
+$ pip install matplotlib
 
 $ deactivate
 ```
